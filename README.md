@@ -5,8 +5,8 @@ A lightning-fast, web-based Sudoku solver built as a Progressive Web App (PWA). 
 Designed with a clean, responsive UI and optimized for mobile devices.
 
 ## ✨ Features
-* **AI-Powered Solver:** Implements a backtracking algorithm that resolves even the most complex puzzles in milliseconds.
-* **Fast Import:** A custom feature allowing users to input an 81-character string to populate the entire board instantly (O(1) parsing).
+* **Fast Algorithmic Solver:** Implements a backtracking algorithm that resolves even the most complex puzzles in milliseconds.
+* **Fast Import:** A custom feature allowing users to input an 81-character string to populate the entire board instantly.
 * **Real-time Validation:** Prevents invalid inputs and detects unsolvable board states before execution.
 * **Progressive Web App (PWA):** Fully installable on iOS and Android devices with offline capabilities via Service Workers.
 * **Color-Coded UI:** Distinctly highlights algorithmically solved numbers versus user inputs.
@@ -20,7 +20,7 @@ The core logic relies on a recursive Depth-First Search (DFS) approach:
 
 ## 🚀 Live Demo & Installation
 You can use the app directly or install it on your mobile device:
-1. Visit the live link: [https://soroush1234417.github.io/sudoku-solver/]
+1. 1. Visit the [Live Demo](https://soroush1234417.github.io/sudoku-solver/).
 2. Click on the browser menu and select **"Add to Home Screen"**.
 3. Launch the app directly from your phone!
 
@@ -30,6 +30,6 @@ You can use the app directly or install it on your mobile device:
 * **Deployment:** GitHub Pages
 
 ## 👨‍💻 Author
-**Soroush Mirzanaziri**  
+**Soroush Mirzanasiri**  
 *Electrical and Computer Engineering Student at Shahid Beheshti University (SBU)*  
 GitHub: [@Soroush1234417](https://github.com/Soroush1234417)
